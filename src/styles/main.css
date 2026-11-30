@@ -689,7 +689,7 @@ body {
   align-items: stretch;
 }
 
-/* On a small laptop the notes go under the results, which keep the full width for their nine bars */
+/* On a small laptop the controls go under the results, which keep the full width for their nine bars */
 @media (max-width: 1100px) {
   .facilitator-view__dashboard--round {
     grid-template-columns: minmax(0, 1fr);
@@ -699,6 +699,11 @@ body {
 .facilitator-view__dashboard--round > .facilitator-view__main > :first-child,
 .facilitator-view__dashboard--round > .facilitator-view__side > :first-child {
   flex: 1;
+}
+
+/* The notes take the whole width under the round, whatever the columns */
+.facilitator-view__dashboard--round > .facilitator-view__notes {
+  grid-column: 1 / -1;
 }
 
 .visually-hidden {

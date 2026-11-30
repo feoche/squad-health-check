@@ -210,14 +210,12 @@ function FacilitatorView({ session, actions }: Props) {
     </>
   );
 
-  // During a round: the category and my vote | notes, then who has voted with the round controls
+  // During a round: the category and my vote | who has voted with the round controls, then the notes across both
   const body = inRound ? (
     <div className="facilitator-view__dashboard facilitator-view__dashboard--round">
       <div className="stack facilitator-view__main">{category}</div>
-      <div className="stack facilitator-view__side">
-        {notes}
-        {controls}
-      </div>
+      <div className="stack facilitator-view__side">{controls}</div>
+      {notes}
     </div>
   ) : (
     <div className="facilitator-view__dashboard">
