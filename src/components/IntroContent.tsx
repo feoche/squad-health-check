@@ -44,7 +44,7 @@ function IntroContent({ categories, anonymity, voteMode, compact = false }: Prop
 
       <Text preset={TEXT_PRESET.heading3}>{voteMode === 'range' ? t.intro.scaleTitle : t.intro.colorsTitle}</Text>
       {voteMode === 'range' && <Text preset={TEXT_PRESET.paragraph}>{t.intro.scaleHint}</Text>}
-      <VoteLegend mode={voteMode} />
+      <VoteLegend mode={voteMode} withOrange />
 
       <Text preset={TEXT_PRESET.heading3}>{t.intro.trendsTitle}</Text>
       <Text preset={TEXT_PRESET.paragraph}>{t.intro.trendsHint}</Text>

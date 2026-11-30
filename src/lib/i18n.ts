@@ -91,6 +91,7 @@ const en = {
   colors: { green: 'Green', orange: 'Orange', red: 'Red' },
   colorFallbacks: {
     green: "Not perfect, but we're happy with how things are and see no need to improve right now.",
+    orange: "There are significant problems to address, but it's not a disaster.",
     red: "This really isn't working and needs to improve quickly.",
   },
   trends: { up: 'Improvement', stable: 'Stability', down: 'Decline' },
@@ -496,6 +497,7 @@ const fr: Messages = {
   colors: { green: 'Vert', orange: 'Orange', red: 'Rouge' },
   colorFallbacks: {
     green: "Pas parfait, mais nous sommes satisfaits ainsi et ne voyons pas de besoin d'amélioration pour l'instant.",
+    orange: "Il y a des problèmes importants à traiter, mais ce n'est pas une catastrophe.",
     red: "Ça ne fonctionne vraiment pas et doit être amélioré très rapidement.",
   },
   trends: { up: 'Amélioration', stable: 'Stabilité', down: 'Dégradation' },
