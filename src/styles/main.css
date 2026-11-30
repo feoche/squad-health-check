@@ -851,6 +851,11 @@ body {
   flex: 1;
 }
 
+.note-fields__textarea {
+  width: 100%;
+  max-width: 800px;
+}
+
 .current-category__position {
   font-weight: normal;
   color: var(--ods-semantic-color-content-neutral);
