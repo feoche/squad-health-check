@@ -13,7 +13,7 @@ import {
   Tile,
 } from '@ovhcloud/ods-react';
 import { Category, Vote, VoteMode, VoteColor, VoteTrend } from '../types';
-import { COLOR_OPTIONS_WORST_FIRST, TREND_OPTIONS_WORST_FIRST } from './voteOptions';
+import { COLOR_BADGE_EMPHASIS, COLOR_OPTIONS_WORST_FIRST, TREND_OPTIONS_WORST_FIRST } from './voteOptions';
 import ColorCards from './ColorCards';
 import ScoreInput from './ScoreInput';
 import { t } from '../lib/i18n';
@@ -93,7 +93,7 @@ function VotingPanel({ category, voteMode, onSubmitVote, initialVote, onCancel, 
                   <div className="voting-panel__radio-body">
                     <RadioControl />
                     <RadioLabel>
-                      <Badge status={option.badge}>{option.label}</Badge>
+                      <Badge status={option.badge} emphasis={COLOR_BADGE_EMPHASIS}>{option.label}</Badge>
                     </RadioLabel>
                   </div>
                 </Radio>

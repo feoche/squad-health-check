@@ -11,7 +11,7 @@ import {
 } from '@ovhcloud/ods-react';
 import { ColorVote, VoteColor, VoteTrend } from '../types';
 import { t as messages } from '../lib/i18n';
-import { COLOR_OPTIONS, TREND_OPTIONS_WORST_FIRST } from './voteOptions';
+import { COLOR_BADGE_EMPHASIS, COLOR_OPTIONS, TREND_OPTIONS_WORST_FIRST } from './voteOptions';
 
 /** Worsening on the left, improving on the right, so healthy-and-improving lands top right. */
 const MATRIX_TRENDS = TREND_OPTIONS_WORST_FIRST;
@@ -63,7 +63,7 @@ function VoteMatrix({ votes, compact = false, offlineVotes = [], onAdjust }: Pro
         {COLOR_OPTIONS.map(({ value: color, label, badge }) => (
           <tr key={color} className={`vote-matrix__row vote-matrix__row--${color}`}>
             <th scope="row" className="vote-matrix__row-header">
-              <Badge status={badge} size={compact ? BADGE_SIZE.md : BADGE_SIZE.lg}>
+              <Badge status={badge} emphasis={COLOR_BADGE_EMPHASIS} size={compact ? BADGE_SIZE.md : BADGE_SIZE.lg}>
                 {label}
               </Badge>
             </th>

@@ -1,4 +1,4 @@
-import { BADGE_STATUS, ICON_NAME, type BadgeStatus, type IconName } from '@ovhcloud/ods-react';
+import { BADGE_EMPHASIS, BADGE_STATUS, ICON_NAME, type BadgeStatus, type IconName } from '@ovhcloud/ods-react';
 import { Category, VoteColor, VoteTrend } from '../types';
 import { t } from '../lib/i18n';
 import { localizeCategory } from '../lib/localizeCategory';
@@ -12,6 +12,9 @@ function withLabels<V extends string, T extends { value: V }>(
     Object.defineProperty(option, 'label', { get: () => labels()[option.value], enumerable: true }),
   ) as (T & { readonly label: string })[];
 }
+
+/** Health colour badges are filled: on the default white badge, orange and red only differ by a brown or red text */
+export const COLOR_BADGE_EMPHASIS = BADGE_EMPHASIS.high;
 
 export const COLOR_OPTIONS = withLabels<
   VoteColor,

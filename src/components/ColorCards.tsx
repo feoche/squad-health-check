@@ -1,6 +1,6 @@
 import { Badge, BADGE_SIZE, Card, CARD_STATUS, type CardStatus, Text, TEXT_PRESET } from '@ovhcloud/ods-react';
 import { Category, VoteColor } from '../types';
-import { COLOR_OPTIONS_WORST_FIRST, colorDescription } from './voteOptions';
+import { COLOR_BADGE_EMPHASIS, COLOR_OPTIONS_WORST_FIRST, colorDescription } from './voteOptions';
 import { t } from '../lib/i18n';
 
 const CARD_COLORS: Record<VoteColor, CardStatus> = {
@@ -40,6 +40,7 @@ function ColorCards({
           <Badge
             className="self-start color-cards__badge"
             status={option.badge}
+            emphasis={COLOR_BADGE_EMPHASIS}
             size={large ? BADGE_SIZE.lg : BADGE_SIZE.md}
           >
             {option.label}

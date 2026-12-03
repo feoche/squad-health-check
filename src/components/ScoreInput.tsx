@@ -3,7 +3,7 @@ import { Badge, BADGE_STATUS, BADGE_SIZE, Range, Text, TEXT_PRESET } from '@ovhc
 import { Category } from '../types';
 import { MAX_SCORE, MIN_SCORE, scoreColor } from '../lib/voteScore';
 import { t } from '../lib/i18n';
-import { COLOR_OPTIONS, scoreEnds } from './voteOptions';
+import { COLOR_BADGE_EMPHASIS, COLOR_OPTIONS, scoreEnds } from './voteOptions';
 
 interface Props {
   category: Category;
@@ -34,13 +34,13 @@ function ScoreInput({ category, score, invalid, onChange }: Props) {
     <div className="score-input">
       <ul className="score-input__ends">
         <li className="score-input__end">
-          <Badge className="score-input__end-badge" status={BADGE_STATUS.critical} aria-hidden="true">{MIN_SCORE}</Badge>
+          <Badge className="score-input__end-badge" status={BADGE_STATUS.critical} emphasis={COLOR_BADGE_EMPHASIS} aria-hidden="true">{MIN_SCORE}</Badge>
           <Text preset={TEXT_PRESET.paragraph} className="score-input__description">
             <span className="visually-hidden">{t.voting.scaleLow}: </span>{low}
           </Text>
         </li>
         <li className="score-input__end">
-          <Badge className="score-input__end-badge" status={BADGE_STATUS.success} aria-hidden="true">{MAX_SCORE}</Badge>
+          <Badge className="score-input__end-badge" status={BADGE_STATUS.success} emphasis={COLOR_BADGE_EMPHASIS} aria-hidden="true">{MAX_SCORE}</Badge>
           <Text preset={TEXT_PRESET.paragraph} className="score-input__description">
             <span className="visually-hidden">{t.voting.scaleHigh}: </span>{high}
           </Text>
@@ -66,7 +66,7 @@ function ScoreInput({ category, score, invalid, onChange }: Props) {
         {score === null ? (
           t.voting.scoreNone
         ) : (
-          <Badge status={COLOR_OPTIONS.find((o) => o.value === scoreColor(score))!.badge} size={BADGE_SIZE.lg}>
+          <Badge status={COLOR_OPTIONS.find((o) => o.value === scoreColor(score))!.badge} emphasis={COLOR_BADGE_EMPHASIS} size={BADGE_SIZE.lg}>
             {t.voting.scoreValue(score)}
           </Badge>
         )}
